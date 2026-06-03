@@ -1,0 +1,8 @@
+psycopg2-binary
+httpx
+groq
+langgraph
+python-dotenv
+fastapi
+uvicorn
+scikit-learn

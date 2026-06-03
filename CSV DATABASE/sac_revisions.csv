@@ -1,0 +1,6 @@
+revision_id,source_id,revision_type,revision_label,effective_from,effective_to,is_current,remarks
+REV_SAC_RATES_001,SRC_SAC_RATES_PDF,initial_load,Current SAC rate load,,,TRUE,"Loaded from SAC.pdf, with SAC.xlsx used only where the print layout broke row continuity."
+REV_SAC_SCHEME_001,SRC_SAC_SCHEME_PDF,initial_load,Current SAC hierarchy load,,,TRUE,Loaded from Scheme of Classification of Services.pdf.
+REV_SAC_NOTES_001,SRC_SAC_NOTES_PDF,initial_load,Current SAC explanatory-note load,,,TRUE,Loaded from SAC Code Plus Product Description.pdf.
+REV_MANUAL_ENRICHMENT_001,SRC_MANUAL_ENRICHMENT,initial_load,Manual enrichment — codes with no PDF notes,,,TRUE,One-time enrichment pass for 6-digit service codes with no coverage in SAC Code Plus Product Description.pdf.
+REV_SAC_UPDATE_002,SRC_MANUAL_ENRICHMENT,data_quality_update,"Data quality update run on 2026-05-28. Phases applied: . Fixes include: artifact removal (quotes, brackets), stale data deactivation (expired event exemptions, Sept 2022 sunset rows), valid_from backfill to 2017-07-01, row_type column addition, scope parsing artifact removal, scope_level corrections.",28-05-2026,,TRUE,Automated data quality script sac_update.py

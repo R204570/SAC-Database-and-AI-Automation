@@ -1,0 +1,6 @@
+source_id,source_name,source_type,source_file,remarks
+SRC_SAC_RATES_PDF,SAC current rates,rate_pdf,SAC.pdf,Primary current SAC rate source approved by user.
+SRC_SAC_SCHEME_PDF,Scheme of Classification of Services,scheme_pdf,Scheme of Classification of Services.pdf,Primary SAC hierarchy source approved by user.
+SRC_SAC_NOTES_PDF,Explanatory Notes to Scheme of Classification of Services,explanatory_pdf,SAC Code Plus Product Description.pdf,Primary explanatory-notes source approved by user.
+SRC_SAC_XLSX_FALLBACK,SAC worksheet fallback,xlsx_fallback,SAC.xlsx,"Used only to repair printed-PDF continuation cells, merged conditions, and one dropped row description."
+SRC_MANUAL_ENRICHMENT,Manual code enrichment,manual_enrichment,,Hand-authored includes/excludes for 6-digit service codes with no coverage in SAC Code Plus Product Description.pdf.
